@@ -9,3 +9,5 @@ A fiercely focused octopus chef in a hachimaki headband runs a busy night ramen 
 `main.py` (stdlib only, no network) validates the 1024x1024 artwork and copies it deterministically to `$MAKEFUN_OUTPUT_DIR/entry.png`. The illustration was made with an image model from the prompt in `PROMPT.md`, as the bounty rules allow; two candidate renders were compared and the more focused, story-rich one kept.
 
 MIT licensed.
+
+All eight arms stay visibly distinct and busy at once: chopsticks hoisting noodles from the steaming stockpot, ladling broth, sliding a finished bowl to the delighted cat, cracking an egg, sprinkling scallions, fanning away steam, holding up the order ticket, and taste-testing with a tiny spoon.

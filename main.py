@@ -53,6 +53,9 @@ def main() -> None:
     data = src.read_bytes()
     if len(data) > MAX_BYTES:
         raise ValueError(f"Artwork is {len(data)} bytes, over the 1 MiB gate")
+    # A truncated picture must never reach the judge.
+    if data[-2:] != b"\xff\xd9":
+        raise ValueError("Missing JPEG end-of-image marker")
     width, height = jpeg_dimensions(data)
     if (width, height) != (EXPECTED_WIDTH, EXPECTED_HEIGHT):
         raise ValueError(
